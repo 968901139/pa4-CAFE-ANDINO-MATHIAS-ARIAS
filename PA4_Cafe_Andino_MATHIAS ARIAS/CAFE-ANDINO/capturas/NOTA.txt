@@ -1,0 +1,1 @@
+Estas dos imágenes son referencias visuales de la composición de Productos incluidas para orientar la sustentación. Para capturas reales del sitio ejecutado, abre productos.html en navegador a tamaño escritorio y luego en vista móvil.
